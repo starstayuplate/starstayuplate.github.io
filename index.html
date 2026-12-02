@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Chuyao 的 AI 应用作品集，记录企业知识检索与业务流程自动化项目。" />
+    <meta name="theme-color" content="#faf9f6" />
+    <title>Chuyao · AI Application Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&amp;family=Geist:wght@400;500&amp;family=Geist+Mono:wght@400&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css?v=32" />
+    <script src="/app.js?v=14" defer></script>
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#projects">跳到项目</a>
+    <header class="site-header">
+      <a class="brand" href="/">CHUYAO</a>
+      <nav aria-label="主导航"><a href="#intro">Index</a><a class="active" href="#projects">Projects</a></nav>
+      <span class="header-mark">AI applications, 2026</span>
+    </header>
+
+    <main>
+      <section class="intro" id="intro">
+        <p class="hello">Hi, I’m Chuyao</p>
+        <h1>I build AI systems that turn enterprise knowledge and workflows into reliable applications.</h1>
+        <div class="intro-art hero-motion">
+          <img class="personal-illustration" src="/assets/portfolio-ai-daydream-v2.png" alt="手绘线条风格的电脑创作者，周围幻想着代码、AI 助手、神经网络和芯片系统" width="1536" height="1024" />
+          <span class="hero-flow-pulse hero-flow-pulse--code" aria-hidden="true"></span>
+          <span class="hero-flow-pulse hero-flow-pulse--network" aria-hidden="true"></span>
+          <span class="hero-flow-pulse hero-flow-pulse--robot" aria-hidden="true"></span>
+          <span class="hero-flow-pulse hero-flow-pulse--chip" aria-hidden="true"></span>
+        </div>
+        <a class="down-link" href="#projects">View projects</a>
+      </section>
+
+      <section class="projects" id="projects">
+        <header class="projects-heading"><h2>Projects</h2></header>
+        <div class="project-list">
+          <article class="project-item">
+            <a class="project-thumb knowledge-thumb" href="/knowledge/" aria-label="查看企业制度知识库项目">
+              <span>01</span>
+              <span class="project-art" aria-hidden="true">
+                <span class="element-wave rag-wave rag-wave--documents"></span>
+                <span class="element-wave rag-wave rag-wave--question"></span>
+                <span class="element-wave rag-wave rag-wave--answer"></span>
+                <img class="project-illustration" src="/assets/rag-handdrawn-v1.png" alt="" />
+                <svg class="robot-trace rag-robot-trace" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+                  <path pathLength="1" d="M585 548 C563 572 563 628 587 650 C621 679 718 675 757 648 C780 629 779 575 758 551 C727 520 616 520 585 548 Z" />
+                  <path pathLength="1" d="M633 661 L631 690 C584 704 568 748 565 807 C622 826 735 827 790 808 C787 748 767 706 720 690 L719 658" />
+                  <path pathLength="1" d="M759 704 C790 704 808 675 817 629 C824 593 835 574 852 562" />
+                </svg>
+              </span>
+              <i>↗</i>
+            </a>
+            <div class="project-info"><p>RAG knowledge system</p><h3><a href="/knowledge/">企业制度知识库</a></h3><p>文档治理、混合检索、引用核查与多轮问答。</p></div>
+          </article>
+          <article class="project-item project-item--reverse">
+            <a class="project-thumb agent-thumb" href="/agent/" aria-label="查看差旅报销预审 Agent 项目">
+              <span>02</span>
+              <span class="project-art" aria-hidden="true">
+                <span class="element-wave agent-wave agent-wave--material"></span>
+                <span class="element-wave agent-wave agent-wave--rules"></span>
+                <span class="element-wave agent-wave agent-wave--checklist"></span>
+                <span class="element-wave agent-wave agent-wave--result"></span>
+                <img class="project-illustration" src="/assets/agent-handdrawn-v1.png" alt="" />
+                <svg class="robot-trace agent-robot-trace" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+                  <path pathLength="1" d="M483 492 C456 526 461 581 488 606 C530 635 620 623 654 596 C677 574 675 512 648 488 C611 456 515 458 483 492 Z" />
+                  <path pathLength="1" d="M552 623 L548 657 C498 672 470 728 454 811 C503 828 618 827 665 809 C657 736 634 687 592 661 L591 621" />
+                  <path pathLength="1" d="M518 681 C518 736 545 758 575 754 C611 747 629 705 649 667" />
+                  <path pathLength="1" d="M649 666 C676 660 690 641 690 618 M685 611 L716 684" />
+                </svg>
+              </span>
+              <i>↗</i>
+            </a>
+            <div class="project-info"><p>Controlled agent workbench</p><h3><a href="/agent/">差旅报销预审 Agent</a></h3><p>材料解析、制度检索、规则计算与人工复核。</p></div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+    <footer class="site-footer"><span>Chuyao portfolio</span><span>© <span data-current-year>2026</span></span></footer>
+  </body>
+</html>
