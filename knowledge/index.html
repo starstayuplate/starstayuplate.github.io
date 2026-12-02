@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="企业制度知识库项目详情。" />
+    <meta name="theme-color" content="#faf9f6" />
+    <title>企业制度知识库 · Chuyao Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&amp;family=Geist:wght@400;500&amp;family=Geist+Mono:wght@400&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css?v=32" />
+    <script src="../app.js?v=12" defer></script>
+  </head>
+  <body class="case-page">
+    <header class="site-header"><a class="brand" href="/">CHUYAO</a><nav aria-label="主导航"><a href="/">Index</a><a class="active" href="/#projects">Projects</a></nav><a class="back-link" href="/">Back to projects</a></header>
+    <main class="case-main">
+      <section class="case-head">
+        <a class="case-back" href="/">Back to projects</a>
+        <p class="case-kicker">Project 01 / RAG knowledge system</p>
+        <h1>企业制度知识库</h1>
+        <p class="case-subtitle">Enterprise Knowledge Base RAG</p>
+        <dl class="case-meta"><div><dt>类型</dt><dd>RAG System</dd></div><div><dt>角色</dt><dd>系统设计 / 全栈</dd></div><div><dt>年份</dt><dd>2026</dd></div><div><dt>状态</dt><dd>Demo ready</dd></div></dl>
+        <div class="case-links"><a href="https://github.com/starstayuplate/enterprise-knowledge-base-rag" target="_blank" rel="noreferrer">GitHub repository</a><span>FastAPI / Streamlit / BGE / FAISS</span></div>
+      </section>
+
+      <section class="case-section"><h2>简介</h2><p class="case-lead">将企业制度文档转化为可维护、可检索、可回看原文的知识系统，在证据不足、版本停用或制度冲突时保留回答边界。</p></section>
+      <section class="case-section"><h2>核心贡献</h2><ul class="case-list"><li>设计通用知识库与专用差旅制度知识库两种使用模式。</li><li>实现文档上传、删除、索引重建、来源展开和多轮会话。</li><li>把文档状态、允许范围和制度冲突纳入生成前的治理过程。</li></ul></section>
+      <section class="case-section"><h2>系统如何运作</h2><ol class="compact-flow"><li><span>01</span><b>文档解析</b><p>提取正文并记录来源、状态和适用范围。</p></li><li><span>02</span><b>混合检索</b><p>BGE + FAISS 与 BM25 候选经 RRF 融合。</p></li><li><span>03</span><b>证据治理</b><p>限定文档范围，补齐相邻证据并检查冲突。</p></li><li><span>04</span><b>引用回答</b><p>生成可展开来源、可回看原文的回答。</p></li></ol></section>
+      <section class="case-section"><h2>框架</h2><div class="framework"><div><b>Interface</b><span>Streamlit</span></div><i>→</i><div><b>API</b><span>FastAPI / Pydantic</span></div><i>→</i><div><b>Retrieval</b><span>BGE / FAISS / BM25 / RRF</span></div><i>→</i><div><b>Delivery</b><span>Docker Compose / Pytest</span></div></div></section>
+      <section class="case-section demo-section"><h2>演示</h2><figure class="case-video"><video controls preload="metadata" playsinline poster="/assets/rag-poster.jpg"><source src="/assets/rag-system-demo.mp4" type="video/mp4" />当前浏览器不支持视频播放。</video><figcaption><span>通用知识库与差旅制度知识库</span><span>01:59 · 含原声</span></figcaption></figure></section>
+      <nav class="case-next" aria-label="项目导航"><span>Next project</span><a href="/agent/">差旅报销预审 Agent</a></nav>
+    </main>
+    <footer class="site-footer"><a href="/">Projects</a><span>© <span data-current-year>2026</span></span></footer>
+  </body>
+</html>
